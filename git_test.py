@@ -10,6 +10,7 @@ def print_hi(name):
     print(f'NOT BAD')
     print(f'GOOD')
     print(f'BAD')
+    print(f'NOT')
 
     print(f'no 4')
 
